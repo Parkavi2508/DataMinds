@@ -1,0 +1,5 @@
+{
+  "name": "Sentix AI: Multimodal Sentiment Platform",
+  "description": "Advanced sentiment analysis system with hybrid ML pipeline, aspect-based insights, and multimodal support.",
+  "requestFramePermissions": ["microphone"]
+}
